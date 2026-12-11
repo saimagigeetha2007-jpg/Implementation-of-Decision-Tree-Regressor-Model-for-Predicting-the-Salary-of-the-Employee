@@ -19,8 +19,8 @@ To write a program to implement the Decision Tree Regressor Model for Predicting
 ```
 
 Program to implement the Decision Tree Regressor Model for Predicting the Salary of the Employee.
-Developed by: Rishabh srivatsav
-RegisterNumber: 212224113001
+Developed by: HEMANTH SAI M
+RegisterNumbeR : 212225040125
 
 ```
 ```
